@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Project-specific data
+# These are large and regenerable from the fetch scripts.
+# A new clone can rebuild everything by running fetch_*.py.
+data/_cache/
+data/predictions/
+
+# Keep the data CSVs themselves out of the repo too — they're large
+# (batters.csv ~10MB, pitch_arsenals.csv ~5MB) and can be regenerated.
+data/*.csv
+
+# Keep the calibration parameters though — they're tiny and represent
+# tuned model state.
+!data/calibration.json
+
+# Keep example/template output, just nothing live
+data/backtest_report.md
+data/backtest_calibration.png
+
+# Allow the data folder itself to exist (with a placeholder)
+!data/
+!data/.gitkeep
