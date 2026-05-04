@@ -1,0 +1,20 @@
+{
+  "platt_a": 1.1573966243287555,
+  "platt_b": 0.10138400060914918,
+  "training_games": 600,
+  "training_sources": [
+    "data\\backtest_games_2024.csv"
+  ],
+  "pre_calibration": {
+    "accuracy": 0.5816666666666667,
+    "brier": 0.23733964333333332,
+    "log_loss": 0.6675371929227513,
+    "ece": 0.038560000000000004
+  },
+  "post_calibration": {
+    "accuracy": 0.59,
+    "brier": 0.23653509398414505,
+    "log_loss": 0.6658716040776724,
+    "ece": 0.03861713306538875
+  }
+}

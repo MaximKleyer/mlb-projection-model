@@ -1,0 +1,3 @@
+pandas>=2.0
+numpy>=1.24
+pybaseball>=2.2  # only needed for scripts/fetch_splits.py

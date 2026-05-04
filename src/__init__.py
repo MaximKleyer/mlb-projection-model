@@ -1,0 +1,76 @@
+"""MLB Projection Model — core package."""
+
+from .data_loader import (
+    load_batters,
+    load_pitchers,
+    load_pitch_arsenals,
+    load_park_factors,
+    load_catcher_data,
+    load_splits,
+    load_player_bio,
+    get_batter_hand,
+    effective_batter_hand,
+    get_player_history,
+)
+from .projection import (
+    project_batter,
+    project_pitcher,
+    project_batter_with_splits,
+    project_pitcher_with_splits,
+)
+from .matchup import (
+    project_pa_outcome,
+    project_pa_outcome_arsenal,
+    log5,
+    apply_framing_adjustment,
+    apply_tto_penalty,
+)
+from .simulator import simulate_game, run_game_simulation
+from .game_projector import (
+    project_game,
+    project_game_v2,
+    project_series,
+    find_mismatches,
+    get_catcher_framing_per_pitch,
+    build_pitcher_segments,
+    project_lineup,
+    project_lineup_vs_pitcher,
+    project_pitcher_full,
+    project_pitcher_full_with_splits,
+    estimate_lineup_handedness,
+)
+
+__all__ = [
+    "load_batters",
+    "load_pitchers",
+    "load_pitch_arsenals",
+    "load_park_factors",
+    "load_catcher_data",
+    "load_splits",
+    "load_player_bio",
+    "get_batter_hand",
+    "effective_batter_hand",
+    "get_player_history",
+    "project_batter",
+    "project_pitcher",
+    "project_batter_with_splits",
+    "project_pitcher_with_splits",
+    "project_pa_outcome",
+    "project_pa_outcome_arsenal",
+    "log5",
+    "apply_framing_adjustment",
+    "apply_tto_penalty",
+    "simulate_game",
+    "run_game_simulation",
+    "project_game",
+    "project_game_v2",
+    "project_series",
+    "find_mismatches",
+    "get_catcher_framing_per_pitch",
+    "build_pitcher_segments",
+    "project_lineup",
+    "project_lineup_vs_pitcher",
+    "project_pitcher_full",
+    "project_pitcher_full_with_splits",
+    "estimate_lineup_handedness",
+]
